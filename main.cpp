@@ -169,4 +169,4 @@ int main() {
 }
 //I did get help from Ai with refining my code. Before this was a huge mess with code everywhere.
 //I mainly used it to help make my code more efficient, and used it to help me with where to
-//impliment the pushback to add it to the array/vector
+//impliment the pushback to add it to the array/vector|
